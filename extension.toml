@@ -1,0 +1,7 @@
+id = "radamanthys"
+name = "Radamanthys"
+version = "1.0.0"
+schema_version = 1
+description = "A dark crimson theme for Zed. Deep reds and dark backgrounds inspired by the judge of the underworld."
+authors = ["r4damanthys"]
+repository = "https://github.com/r4damanthys/radamanthys-zed"
